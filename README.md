@@ -7,8 +7,11 @@ e bem ele permitiu que eu faça o Templex, como alternativa para as pessoas com 
 # Como instalar
 
 Clone o repositório: ``git clone https://github.com/Ex3cutor76-V1/Templex.git``
+
 Entre no repositório: ``cd Templex/``
+
 Dê permissão ao script: ``chmod +x Templex.sh``
+
 Ai para usar: ``./Templex.sh`` ou ``bash Templex.sh``
 
 # Créditos
