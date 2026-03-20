@@ -6,6 +6,8 @@ e bem ele permitiu que eu faça o Templex, como alternativa para as pessoas com 
 
 # Como instalar
 
+Primeiro, instale o requisito: ``pkg install git``
+
 Clone o repositório: ``git clone https://github.com/Ex3cutor76-V1/Templex.git``
 
 Entre no repositório: ``cd Templex/``
